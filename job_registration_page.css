@@ -1,0 +1,64 @@
+
+body {
+    background-color: lightcyan;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.registration-box {
+    width: 350px;
+    background-color: white;
+    margin: 40px auto;
+    padding: 25px;
+    border: 2px solid rgb(128, 0, 96);
+    border-radius: 10px;
+}
+
+h1 {
+    color: rgb(0, 8, 0);
+    font-family: Georgia, serif;
+    font-size: 28px;
+    text-align: center;
+}
+
+p {
+    color: gray;
+    font-family: "Times New Roman", serif;
+    font-style: italic;
+    text-align: center;
+}
+
+label {
+    display: block;
+    color: rgb(22, 0, 100);
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: green;
+}
+
+button[type="reset"] {
+    background-color: rgb(247, 3, 3);
+}

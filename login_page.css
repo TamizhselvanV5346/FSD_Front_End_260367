@@ -1,0 +1,51 @@
+
+body {
+    background-color: lightblue;
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+}
+
+.login-box {
+    width: 300px;
+    background-color: white;
+    margin: 100px auto;
+    padding: 25px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+p {
+    text-align: center;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
