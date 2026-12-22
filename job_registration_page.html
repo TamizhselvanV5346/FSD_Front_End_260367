@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Registration</title>
+    <link rel="stylesheet" href="job_registration_page.css">
+</head>
+<body>
+
+    <div class="registration-box">
+        <h1>Job Registration Portal</h1>
+        <p>Fill in your details to apply for the job.</p>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" placeholder="Enter mobile number" required>
+
+            <label>Qualification</label>
+            <select required>
+                <option value="">Select Qualification</option>
+                <option>B.E / B.Tech</option>
+                <option>B.Sc</option>
+                <option>B.Com</option>
+                <option>M.E / M.Tech</option>
+                <option>Others</option>
+            </select>
+
+            <label>Job Position</label>
+            <select required>
+                <option value="">Select Job Position</option>
+                <option>Web Developer</option>
+                <option>Software Developer</option>
+                <option>Data Analyst</option>
+                <option>Software Tester</option>
+            </select>
+
+            <label>Upload Resume</label>
+            <input type="file" accept=".pdf,.doc,.docx" required>
+
+            <button type="submit">Register</button>
+            <button type="reset">Clear</button>
+        </form>
+    </div>
+
+</body>
+</html>
